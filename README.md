@@ -14,6 +14,12 @@
 </p>
 
 
+### Who is this handbook for
+
+- Developers using TFHE-rs in applications and needing a deeper understanding of how the library works under the hood.
+- Researchers who want an implementation-oriented description of Zama's TFHE variant, including parameter choices and performance trade-offs.
+- Engineers evaluating FHE solutions and looking for concrete benchmarks and implementation details rather than only high-level overviews.
+
 ## Abstract
 
 This document presents TFHE-rs, Zama’s Rust library implementing an enhanced
